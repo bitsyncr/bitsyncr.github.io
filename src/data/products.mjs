@@ -53,6 +53,31 @@ export const products = [
   },
 ];
 
+// Apps published by other companies that we have engineered for. They are shown
+// apart from our own products and always name the publisher.
+export const contributions = [
+  {
+    slug: 'smart-solar',
+    name: 'Smart Solar',
+    publisher: 'Mate Developers',
+    platform: 'Android',
+    theme: 'solar',
+    icon: 'assets/img/products/solar-icon.png',
+    tagline: 'Your solar inverter, readable from anywhere.',
+    description:
+      'An app for monitoring and controlling solar inverters over Wi-Fi and the cloud, built with Flutter and Firebase. It works with Smart Solar monitoring devices.',
+    note: "BitSyncr's founder is a principal developer of the app.",
+    features: [
+      ['Live readings', 'Solar, battery, grid and load values as they change.'],
+      ['History & statistics', 'Charts from the last minutes to monthly energy use.'],
+      ['Inverter control', 'Change supported settings and operating modes remotely.'],
+      ['Timers & alerts', 'Scheduled actions and notifications for important events.'],
+    ],
+    store: 'https://play.google.com/store/apps/details?id=com.matedevelopers.smartsolar',
+    stat: '100K+ downloads on Google Play',
+  },
+];
+
 export const tools = [
   {
     name: 'Image Optimize',
