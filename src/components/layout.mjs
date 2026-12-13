@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { site, nav } from '../data/site.mjs';
-import { products, tools } from '../data/products.mjs';
+import { products } from '../data/products.mjs';
 import { mark } from './mark.mjs';
 import { icon } from './icons.mjs';
 
@@ -55,7 +55,6 @@ const footer = (root, home) => {
         <h2>Products</h2>
         <ul>
           ${products.map((p) => `<li><a href="${href(root, p.page || p.store)}"${p.page ? '' : ` ${ext}`}>${esc(p.name)}</a></li>`).join('')}
-          ${tools.map((t) => `<li><a href="${href(root, t.href)}">${esc(t.name)}</a></li>`).join('')}
         </ul>
       </div>
       <div>

@@ -78,11 +78,3 @@ export const contributions = [
     stat: '100K+ downloads on Google Play',
   },
 ];
-
-export const tools = [
-  {
-    name: 'Image Optimize',
-    description: 'Free browser tool that resizes and compresses student photos for school registration uploads.',
-    href: 'ImageOptimize/',
-  },
-];

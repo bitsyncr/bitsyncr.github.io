@@ -15,7 +15,7 @@ out('silent-salah/index.html', silentSalah());
 out('silent-salah/privacy.html', privacy());
 out('404.html', notFound());
 
-const urls = ['/', '/silent-salah/', '/silent-salah/privacy.html', '/ImageOptimize/'];
+const urls = ['/', '/silent-salah/', '/silent-salah/privacy.html'];
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join('\n')}
