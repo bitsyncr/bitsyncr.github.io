@@ -1,4 +1,4 @@
-import { products, tools } from '../data/products.mjs';
+import { products, contributions, tools } from '../data/products.mjs';
 import { esc, href, ext } from './layout.mjs';
 import { icon } from './icons.mjs';
 
@@ -59,6 +59,40 @@ const showcase = (p, i) => `<article class="product theme-${p.theme || 'plum'}${
   <div class="product-visual">${productVisual(p)}</div>
 </article>`;
 
+// Illustration of the energy a solar monitoring app reports on (not a screenshot).
+const energyFlow = () => `<figure class="flow-art">
+  <svg viewBox="0 0 420 320" role="img" aria-label="Illustration: solar panels feed an inverter, which powers the battery and home load and connects to the grid">
+    <g class="rails"><path d="M210 82V128M178 160H92V232M210 192V232M242 160H328V232"/></g>
+    <g class="charge"><path pathLength="100" d="M210 82V128"/><path pathLength="100" d="M178 160H92V232"/><path pathLength="100" d="M210 192V232"/><path pathLength="100" d="M328 232V160H242"/></g>
+    <g class="unit"><rect x="150" y="18" width="120" height="64" rx="14"/><path d="M174 36h72l8 28h-88ZM198 36l-4 28M222 36l4 28M170 50h80"/></g>
+    <g class="hub"><path d="M210 124l32 18v36l-32 18-32-18v-36Z"/><path d="M214 144l-12 18h9l-5 15 14-21h-10Z"/></g>
+    <g class="unit"><rect x="52" y="232" width="80" height="64" rx="14"/><path d="M72 252h36v24H72ZM108 259h5v10h-5M79 258v12M87 258v12M95 258v12"/></g>
+    <g class="unit"><rect x="170" y="232" width="80" height="64" rx="14"/><path d="M192 264l18-16 18 16M197 261v19h26v-19"/></g>
+    <g class="unit"><rect x="288" y="232" width="80" height="64" rx="14"/><path d="M316 282l12-36 12 36M319 272h18M313 254h30"/></g>
+    <g class="labels"><text x="292" y="54">Solar</text><text x="254" y="128">Inverter</text><text x="92" y="314">Battery</text><text x="210" y="314">Load</text><text x="328" y="314">Grid</text></g>
+  </svg>
+  <figcaption>Energy flow, illustrated</figcaption>
+</figure>`;
+
+const contribution = (c) => `<article class="product theme-${c.theme} flip" id="${c.slug}" data-reveal aria-labelledby="${c.slug}-title">
+  <div class="product-copy">
+    <div class="product-id">
+      <img src="${c.icon}" alt="" width="56" height="56" loading="lazy">
+      <div><h3 id="${c.slug}-title">${esc(c.name)}</h3><span>${esc(c.platform)} · Published by ${esc(c.publisher)}</span></div>
+    </div>
+    <p class="product-tagline">${esc(c.tagline)}</p>
+    <p>${esc(c.description)}</p>
+    <dl class="features">
+      ${c.features.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('\n      ')}
+    </dl>
+    <p class="credit">${esc(c.note)}${c.stat ? ` <b>${esc(c.stat)}.</b>` : ''}</p>
+    <div class="actions">
+      <a class="btn btn-light" href="${c.store}" ${ext}>${icon('play')} View on Google Play</a>
+    </div>
+  </div>
+  <div class="product-visual">${energyFlow()}</div>
+</article>`;
+
 export const productsSection = () => `<section class="section products" id="products" aria-labelledby="products-title">
   <span class="anchor-alias" id="portfolio"></span>
   <div class="wrap">
@@ -68,6 +102,11 @@ export const productsSection = () => `<section class="section products" id="prod
       <p>Apps we design, own and keep improving.</p>
     </div>
     ${products.map(showcase).join('\n    ')}
+    ${contributions.length ? `<div class="subhead" data-reveal>
+      <h3>Engineering work beyond our own products</h3>
+      <p>Apps published by others that we have helped build.</p>
+    </div>
+    ${contributions.map(contribution).join('\n    ')}` : ''}
     ${tools.map((t) => `<a class="tool-row" href="${t.href}" data-reveal>
       <span class="tag">Free tool</span>
       <b>${esc(t.name)}</b>

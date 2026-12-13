@@ -78,7 +78,7 @@
     const pause = new IntersectionObserver((entries) => {
       entries.forEach((e) => e.target.classList.toggle('offscreen', !e.isIntersecting));
     });
-    $$('.stage, .tile, .geo').forEach((el) => pause.observe(el));
+    $$('.stage, .tile, .geo, .flow-art').forEach((el) => pause.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add('in'));
   }
