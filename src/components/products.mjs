@@ -1,4 +1,4 @@
-import { products, contributions, tools } from '../data/products.mjs';
+import { products, contributions } from '../data/products.mjs';
 import { esc, href, ext } from './layout.mjs';
 import { icon } from './icons.mjs';
 
@@ -108,11 +108,5 @@ export const productsSection = () => `<section class="section products" id="prod
       <p>Apps published by others that we have helped build.</p>
     </div>
     ${contributions.map(contribution).join('\n    ')}` : ''}
-    ${tools.map((t) => `<a class="tool-row" href="${t.href}" data-reveal>
-      <span class="tag">Free tool</span>
-      <b>${esc(t.name)}</b>
-      <span>${esc(t.description)}</span>
-      ${icon('arrow')}
-    </a>`).join('\n    ')}
   </div>
 </section>`;
