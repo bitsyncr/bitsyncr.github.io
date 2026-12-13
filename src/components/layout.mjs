@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { site, nav } from '../data/site.mjs';
 import { products, tools } from '../data/products.mjs';
 import { mark } from './mark.mjs';
@@ -68,6 +70,13 @@ const footer = (root, home) => {
 </footer>`;
 };
 
+// GitHub Pages lets browsers reuse a file for 10 minutes. A content hash in the
+// URL makes a changed stylesheet or script load along with the new HTML.
+const versioned = (root, file) => {
+  const hash = createHash('sha256').update(readFileSync(new URL(`../../${file}`, import.meta.url))).digest('hex').slice(0, 8);
+  return `${root}${file}?v=${hash}`;
+};
+
 export const layout = ({ title, description, path, root = '', home = false, body, jsonLd, noindex = false, bodyClass = '' }) => {
   const url = site.url + path;
   const image = `${site.url}/assets/img/og-image.png`;
@@ -97,9 +106,9 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="${root}assets/css/site.css">
+<link rel="stylesheet" href="${versioned(root, 'assets/css/site.css')}">
 <script>document.documentElement.classList.add('js')</script>
-<script src="${root}assets/js/site.js" defer></script>
+<script src="${versioned(root, 'assets/js/site.js')}" defer></script>
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>

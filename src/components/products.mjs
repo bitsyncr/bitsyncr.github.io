@@ -88,6 +88,7 @@ const contribution = (c) => `<article class="product theme-${c.theme} flip" id="
     <p class="credit">${esc(c.note)}${c.stat ? ` <b>${esc(c.stat)}.</b>` : ''}</p>
     <div class="actions">
       <a class="btn btn-light" href="${c.store}" ${ext}>${icon('play')} View on Google Play</a>
+      ${c.appStore ? `<a class="btn btn-ghost" href="${c.appStore}" ${ext}>View on the App Store ${icon('out')}</a>` : ''}
     </div>
   </div>
   <div class="product-visual">${energyFlow()}</div>
