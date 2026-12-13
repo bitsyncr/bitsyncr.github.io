@@ -59,14 +59,14 @@ export const contributions = [
   {
     slug: 'smart-solar',
     name: 'Smart Solar',
-    publisher: 'Mate Developers',
-    platform: 'Android',
+    publisher: 'Mate Developers and Sheraz Aslam',
+    platform: 'Android & iOS',
     theme: 'solar',
     icon: 'assets/img/products/solar-icon.png',
     tagline: 'Your solar inverter, readable from anywhere.',
     description:
       'An app for monitoring and controlling solar inverters over Wi-Fi and the cloud, built with Flutter and Firebase. It works with Smart Solar monitoring devices.',
-    note: "BitSyncr's founder is a principal developer of the app.",
+    note: "BitSyncr's founder is a principal developer of the Android app and built the iOS app.",
     features: [
       ['Live readings', 'Solar, battery, grid and load values as they change.'],
       ['History & statistics', 'Charts from the last minutes to monthly energy use.'],
@@ -74,6 +74,7 @@ export const contributions = [
       ['Timers & alerts', 'Scheduled actions and notifications for important events.'],
     ],
     store: 'https://play.google.com/store/apps/details?id=com.matedevelopers.smartsolar',
+    appStore: 'https://apps.apple.com/pk/app/smart-solar/id6742374869',
     stat: '100K+ downloads on Google Play',
   },
 ];
