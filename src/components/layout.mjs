@@ -64,7 +64,7 @@ const footer = (root, home) => {
         </ul>
       </div>
     </div>
-    <p class="copyright">© ${year > site.founded ? `${site.founded}–${year}` : site.founded} BitSyncr. All rights reserved.</p>
+    <p class="copyright">© ${site.founded}–<span data-year>${year}</span> BitSyncr. All rights reserved.</p>
   </div>
 </footer>`;
 };
