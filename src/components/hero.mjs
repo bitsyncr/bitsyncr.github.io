@@ -15,10 +15,12 @@ export const hero = () => `<section class="hero" id="home" aria-labelledby="hero
 
   <div class="stage wrap" data-parallax-root>
     <svg class="wires" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
-      <path class="wire" d="M500 180 H400 L340 120 H210"/>
-      <path class="wire" d="M500 180 H600 L660 240 H790"/>
-      <path class="pulse" pathLength="100" d="M500 180 H400 L340 120 H210"/>
-      <path class="pulse pulse-2" pathLength="100" d="M500 180 H600 L660 240 H790"/>
+      <path class="wire" d="M500 180 H400 L340 80 H210"/>
+      <path class="wire" d="M500 180 H400 L340 280 H210"/>
+      <path class="wire" d="M500 180 H790"/>
+      <path class="pulse" pathLength="100" d="M500 180 H400 L340 80 H210"/>
+      <path class="pulse pulse-2" pathLength="100" d="M500 180 H790"/>
+      <path class="pulse pulse-3" pathLength="100" d="M500 180 H400 L340 280 H210"/>
     </svg>
 
     <a class="chip-card chip-salah" href="#silent-salah" data-depth="14">
@@ -37,6 +39,11 @@ export const hero = () => `<section class="hero" id="home" aria-labelledby="hero
     <a class="chip-card chip-expense" href="#expense-tracker" data-depth="18">
       <span class="chip-head"><img src="assets/img/products/expense-icon.png" alt="" width="40" height="40"><span><b>Expense Tracker</b><small>Live on Google Play</small></span></span>
       <span class="meter" aria-hidden="true"><i style="--w:72%"></i><i style="--w:44%"></i><i style="--w:58%"></i></span>
+    </a>
+
+    <a class="chip-card chip-mangwao" href="#mangwao" data-depth="12">
+      <span class="chip-head"><img src="assets/img/products/mangwao-icon.png" alt="" width="40" height="40"><span><b>Mangwao</b><small>Live on Google Play</small></span></span>
+      <span class="ride" aria-hidden="true"><span class="ride-road"><i></i></span><small>Order on the way</small></span>
     </a>
   </div>
 </section>`;
