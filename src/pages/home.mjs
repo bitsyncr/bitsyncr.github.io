@@ -26,6 +26,7 @@ export const home = () =>
           url: `${site.url}/`,
           logo: `${site.url}/assets/img/logo-512.png`,
           email: site.email,
+          foundingDate: String(site.founded),
           sameAs: [site.instagram.url, site.playDeveloper],
           knowsAbout: ['Mobile app development', 'Flutter app development', 'Android applications', 'iOS applications', 'Custom software development', 'AI application development'],
         },

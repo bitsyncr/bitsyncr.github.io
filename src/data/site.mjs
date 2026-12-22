@@ -1,6 +1,7 @@
 // Company-wide settings. Edit here, then run `npm run build`.
 export const site = {
   name: 'BitSyncr',
+  founded: 2025,
   url: 'https://www.bitsyncr.com',
   email: 'bitsyncr@gmail.com',
   whatsapp: { number: '923218330134', display: '+92 321 8330134' },
