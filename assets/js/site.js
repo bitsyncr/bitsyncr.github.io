@@ -5,6 +5,10 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 
+  /* ---------- Copyright year: follows the calendar without a rebuild ---------- */
+  // Never goes below the year the page was built, in case a device clock is wrong.
+  $$('[data-year]').forEach((el) => (el.textContent = Math.max(Number(el.textContent), new Date().getFullYear())));
+
   /* ---------- Header and mobile menu ---------- */
   const header = $('[data-header]');
   const menuBtn = $('[data-menu]');
