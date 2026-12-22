@@ -54,7 +54,9 @@ const showcase = (p, i) => `<article class="product theme-${p.theme || 'plum'}${
     <div class="actions">
       ${p.store ? `<a class="btn btn-light" href="${p.store}" ${ext}>${icon('play')} Get it on Google Play</a>` : ''}
       ${p.page ? `<a class="btn btn-ghost" href="${p.page}">About the app ${icon('arrow')}</a>` : ''}
+      ${p.website ? `<a class="btn btn-ghost" href="${p.website}" ${ext}>Visit website ${icon('out')}</a>` : ''}
     </div>
+    ${p.more ? `<p class="more">Also on Google Play: ${p.more.map(([label, url]) => `<a href="${url}" ${ext}>${esc(label)}</a>`).join(' · ')}</p>` : ''}
   </div>
   <div class="product-visual">${productVisual(p)}</div>
 </article>`;

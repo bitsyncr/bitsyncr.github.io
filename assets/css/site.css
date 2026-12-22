@@ -241,6 +241,11 @@ section[id], article[id] { scroll-margin-top: 80px; }
 .product.flip .product-copy { order: 2; }
 .theme-salah { background: radial-gradient(90% 90% at 85% 15%, #11582a, transparent 65%), #062a14; --soft: #b8d6bf; }
 .theme-expense { background: radial-gradient(90% 90% at 15% 15%, #8c2b2c, transparent 70%), #3a1017; --soft: #f1c3c0; }
+/* Mangwao: its own indigo and mango */
+.theme-mangwao { background: radial-gradient(90% 90% at 85% 15%, #3b33a0, transparent 65%), #16123f; --soft: #cbc8ee; --accent: #ffb020; }
+.theme-mangwao .phone img { aspect-ratio: 540 / 1170; }
+.more { margin-top: 1rem; font-size: .92rem; }
+.more a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
 .theme-plum { background: var(--night-2); --soft: var(--on-dark-2); }
 .product-copy { padding: clamp(1.5rem, 4.5vw, 4rem); display: flex; flex-direction: column; justify-content: center; min-width: 0; }
 .product-copy > p, .page-hero p { color: var(--soft, var(--on-dark-2)); }

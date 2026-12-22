@@ -1,10 +1,12 @@
 // Add a product by adding an object to this list, then run `npm run build`.
 // It appears in the Products section and in the footer automatically.
 //
-//  theme   colour identity of the panel: 'salah', 'expense', or 'plum' (default)
+//  theme   colour identity of the panel: 'salah', 'expense', 'mangwao', or 'plum' (default)
 //  visual  { type: 'screens', screens: [{ src, alt, width, height }] }
 //          { type: 'geofence' }   (the Silent Salah illustration)
 //  page    optional on-site page for the product
+//  website optional separate website for the product
+//  more    optional [label, url] links to companion apps
 export const products = [
   {
     slug: 'silent-salah',
@@ -48,6 +50,36 @@ export const products = [
       screens: [
         { src: 'assets/img/products/expense-home.jpg', alt: 'Expense Tracker home screen with monthly budget progress', width: 640, height: 1186 },
         { src: 'assets/img/products/expense-add.jpg', alt: 'Expense Tracker add transaction screen', width: 640, height: 1304 },
+      ],
+    },
+  },
+  {
+    slug: 'mangwao',
+    name: 'Mangwao',
+    platform: 'Android',
+    theme: 'mangwao',
+    icon: 'assets/img/products/mangwao-icon.png',
+    tagline: 'Jo chahiye, mangwao.',
+    description:
+      'A food delivery service: customers order from nearby restaurants and pay cash on delivery, restaurants run their orders from a phone, and riders bring the food to the door.',
+    features: [
+      ['Order & track', 'Browse menus, add notes to dishes and follow your rider on a live map.'],
+      ['For restaurants', 'Mangwao Store takes new orders and manages the menu and opening hours.'],
+      ['For riders', 'Mangwao Rider shows pick-up, drop-off, directions and earnings.'],
+      ['Your own brand', 'A branded app with a restaurant’s own name, logo and colours.'],
+    ],
+    store: 'https://play.google.com/store/apps/details?id=com.arslanriaz.food_delivery',
+    website: 'https://food-delivery-app-ar26.web.app/',
+    more: [
+      ['Mangwao Store', 'https://play.google.com/store/apps/details?id=com.arslanriaz.food_store'],
+      ['Mangwao Rider', 'https://play.google.com/store/apps/details?id=com.arslanriaz.food_rider'],
+    ],
+    privacy: 'https://food-delivery-app-ar26.web.app/privacy',
+    visual: {
+      type: 'screens',
+      screens: [
+        { src: 'assets/img/products/mangwao-home.webp', alt: 'Mangwao home screen listing nearby restaurants', width: 540, height: 1170 },
+        { src: 'assets/img/products/mangwao-tracking.webp', alt: 'Mangwao order tracking screen showing the rider on the way', width: 540, height: 1170 },
       ],
     },
   },

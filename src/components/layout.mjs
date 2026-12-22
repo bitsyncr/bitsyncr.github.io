@@ -54,7 +54,7 @@ const footer = (root, home) => {
       <div>
         <h2>Products</h2>
         <ul>
-          ${products.map((p) => `<li><a href="${href(root, p.page || p.store)}"${p.page ? '' : ` ${ext}`}>${esc(p.name)}</a></li>`).join('')}
+          ${products.map((p) => `<li><a href="${href(root, p.page || p.website || p.store)}"${p.page ? '' : ` ${ext}`}>${esc(p.name)}</a></li>`).join('')}
         </ul>
       </div>
       <div>
