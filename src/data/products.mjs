@@ -6,6 +6,7 @@
 //          { type: 'geofence' }   (the Silent Salah illustration)
 //  page    optional on-site page for the product
 //  website optional separate website for the product
+//  soon    text shown in place of the store button until `store` is set
 //  more    optional [label, url] links to companion apps
 export const products = [
   {
@@ -80,6 +81,34 @@ export const products = [
       screens: [
         { src: 'assets/img/products/mangwao-home.webp', alt: 'Mangwao home screen listing nearby restaurants', width: 540, height: 1170 },
         { src: 'assets/img/products/mangwao-tracking.webp', alt: 'Mangwao order tracking screen showing the rider on the way', width: 540, height: 1170 },
+      ],
+    },
+  },
+  {
+    slug: 'geomimic',
+    name: 'GeoMimic',
+    platform: 'Android',
+    theme: 'geomimic',
+    icon: 'assets/img/products/geomimic-icon.png',
+    tagline: 'Put your phone anywhere on the map.',
+    description:
+      'A mock location tool for developers, testers and anyone who prefers not to give their real position to every app. Pick a point on the map, press Start, and your phone reports that position until you stop.',
+    features: [
+      ['Pick any place', 'Tap the map, search for a place or type coordinates.'],
+      ['Floating joystick', 'Move the position from on top of other apps, at walking to driving speed.'],
+      ['Widget & notification', 'Start from the home screen and stop from the notification.'],
+      ['Saved places', 'Keep favourites, and import or export them as GPX files.'],
+    ],
+    // Not on Google Play yet. When it is live, replace `soon` with
+    // store: 'https://play.google.com/store/apps/details?id=com.bitsyncr.geomimic'
+    soon: 'Coming soon to Google Play',
+    page: 'geomimic/',
+    privacy: 'geomimic/privacy.html',
+    visual: {
+      type: 'screens',
+      screens: [
+        { src: 'assets/img/products/geomimic-map.webp', alt: 'GeoMimic map screen with a chosen point', width: 540, height: 960 },
+        { src: 'assets/img/products/geomimic-joystick.webp', alt: 'GeoMimic floating joystick over the map', width: 540, height: 960 },
       ],
     },
   },
