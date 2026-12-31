@@ -248,6 +248,8 @@ section[id], article[id] { scroll-margin-top: 80px; }
 .theme-mangwao .phone img { aspect-ratio: 540 / 1170; }
 .more { margin-top: 1rem; font-size: .92rem; }
 .more a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.theme-geomimic { background: radial-gradient(90% 90% at 15% 15%, #0f766e, transparent 68%), #06282a; --soft: #b5dbd6; }
+.theme-geomimic .phone img { aspect-ratio: 540 / 960; }
 .theme-plum { background: var(--night-2); --soft: var(--on-dark-2); }
 .product-copy { padding: clamp(1.5rem, 4.5vw, 4rem); display: flex; flex-direction: column; justify-content: center; min-width: 0; }
 .product-copy > p, .page-hero p { color: var(--soft, var(--on-dark-2)); }

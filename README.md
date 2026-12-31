@@ -16,4 +16,4 @@ changing CSS or JS too: it updates the version on their links.
 | `src/pages/` | Page assembly, privacy policy text |
 | `assets/css/site.css`, `assets/js/site.js` | Design system and interactions |
 
-Do not edit `index.html`, `404.html` or `silent-salah/*.html` by hand.
+Do not edit `index.html`, `404.html` `silent-salah/*.html` or `geomimic/*.html` by hand.

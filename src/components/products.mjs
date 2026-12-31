@@ -44,7 +44,7 @@ const showcase = (p, i) => `<article class="product theme-${p.theme || 'plum'}${
   <div class="product-copy">
     <div class="product-id">
       <img src="${p.icon}" alt="" width="56" height="56" loading="lazy">
-      <div><h3 id="${p.slug}-title">${esc(p.name)}</h3><span>${esc(p.platform)}</span></div>
+      <div><h3 id="${p.slug}-title">${esc(p.name)}</h3><span>${esc(p.platform)}${p.soon ? ` · ${esc(p.soon)}` : ''}</span></div>
     </div>
     <p class="product-tagline">${esc(p.tagline)}</p>
     <p>${esc(p.description)}</p>
@@ -76,7 +76,8 @@ const energyFlow = () => `<figure class="flow-art">
   <figcaption>Energy flow, illustrated</figcaption>
 </figure>`;
 
-const contribution = (c) => `<article class="product theme-${c.theme} flip" id="${c.slug}" data-reveal aria-labelledby="${c.slug}-title">
+// Carries on the left/right alternation from the product list above it.
+const contribution = (c, i) => `<article class="product theme-${c.theme}${(products.length + i) % 2 ? ' flip' : ''}" id="${c.slug}" data-reveal aria-labelledby="${c.slug}-title">
   <div class="product-copy">
     <div class="product-id">
       <img src="${c.icon}" alt="" width="56" height="56" loading="lazy">
