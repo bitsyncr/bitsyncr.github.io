@@ -17,9 +17,11 @@ export const hero = () => `<section class="hero" id="home" aria-labelledby="hero
     <svg class="wires" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
       <path class="wire" d="M500 180 H400 L340 80 H210"/>
       <path class="wire" d="M500 180 H400 L340 280 H210"/>
-      <path class="wire" d="M500 180 H790"/>
+      <path class="wire" d="M500 180 H600 L660 80 H790"/>
+      <path class="wire" d="M500 180 H600 L660 280 H790"/>
       <path class="pulse" pathLength="100" d="M500 180 H400 L340 80 H210"/>
-      <path class="pulse pulse-2" pathLength="100" d="M500 180 H790"/>
+      <path class="pulse pulse-2" pathLength="100" d="M500 180 H600 L660 80 H790"/>
+      <path class="pulse pulse-4" pathLength="100" d="M500 180 H600 L660 280 H790"/>
       <path class="pulse pulse-3" pathLength="100" d="M500 180 H400 L340 280 H210"/>
     </svg>
 
@@ -44,6 +46,11 @@ export const hero = () => `<section class="hero" id="home" aria-labelledby="hero
     <a class="chip-card chip-mangwao" href="#mangwao" data-depth="12">
       <span class="chip-head"><img src="assets/img/products/mangwao-icon.png" alt="" width="40" height="40"><span><b>Mangwao</b><small>Live on Google Play</small></span></span>
       <span class="ride" aria-hidden="true"><span class="ride-road"><i></i></span><small>Order on the way</small></span>
+    </a>
+
+    <a class="chip-card chip-geomimic" href="#geomimic" data-depth="16">
+      <span class="chip-head"><img src="assets/img/products/geomimic-icon.png" alt="" width="40" height="40"><span><b>GeoMimic</b><small>Live on Google Play</small></span></span>
+      <span class="mock" aria-hidden="true"><span class="mock-map"><i></i></span><small>Mock location on</small></span>
     </a>
   </div>
 </section>`;

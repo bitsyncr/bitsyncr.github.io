@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/site.css?v=21105154">
+<link rel="stylesheet" href="assets/css/site.css?v=3e0aa4b6">
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/js/site.js?v=62a7750d" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.bitsyncr.com/#org","name":"BitSyncr","url":"https://www.bitsyncr.com/","logo":"https://www.bitsyncr.com/assets/img/logo-512.png","email":"bitsyncr@gmail.com","foundingDate":"2025","sameAs":["https://www.instagram.com/bitsyncr","https://play.google.com/store/apps/developer?id=BitSyncr"],"knowsAbout":["Mobile app development","Flutter app development","Android applications","iOS applications","Custom software development","AI application development"]},{"@type":"MobileApplication","name":"Silent Salah","description":"Silent Salah silences your phone when you enter a mosque and restores your sound when you leave, so you never have to remember.","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.bitsyncr.silentsalah","publisher":{"@id":"https://www.bitsyncr.com/#org"}},{"@type":"MobileApplication","name":"Expense Tracker","description":"A simple, practical money manager. Log income and expenses in seconds, set monthly budgets and see spending by category.","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.bitsyncr.expensetracker","publisher":{"@id":"https://www.bitsyncr.com/#org"}},{"@type":"MobileApplication","name":"Mangwao","description":"A food delivery service: customers order from nearby restaurants and pay cash on delivery, restaurants run their orders from a phone, and riders bring the food to the door.","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.arslanriaz.food_delivery","publisher":{"@id":"https://www.bitsyncr.com/#org"}},{"@type":"MobileApplication","name":"GeoMimic","description":"A mock location tool for developers, testers and anyone who prefers not to give their real position to every app. Pick a point on the map, press Start, and your phone reports that position until you stop.","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.bitsyncr.geomimic","publisher":{"@id":"https://www.bitsyncr.com/#org"}}]}</script>
@@ -60,9 +60,11 @@
     <svg class="wires" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
       <path class="wire" d="M500 180 H400 L340 80 H210"/>
       <path class="wire" d="M500 180 H400 L340 280 H210"/>
-      <path class="wire" d="M500 180 H790"/>
+      <path class="wire" d="M500 180 H600 L660 80 H790"/>
+      <path class="wire" d="M500 180 H600 L660 280 H790"/>
       <path class="pulse" pathLength="100" d="M500 180 H400 L340 80 H210"/>
-      <path class="pulse pulse-2" pathLength="100" d="M500 180 H790"/>
+      <path class="pulse pulse-2" pathLength="100" d="M500 180 H600 L660 80 H790"/>
+      <path class="pulse pulse-4" pathLength="100" d="M500 180 H600 L660 280 H790"/>
       <path class="pulse pulse-3" pathLength="100" d="M500 180 H400 L340 280 H210"/>
     </svg>
 
@@ -87,6 +89,11 @@
     <a class="chip-card chip-mangwao" href="#mangwao" data-depth="12">
       <span class="chip-head"><img src="assets/img/products/mangwao-icon.png" alt="" width="40" height="40"><span><b>Mangwao</b><small>Live on Google Play</small></span></span>
       <span class="ride" aria-hidden="true"><span class="ride-road"><i></i></span><small>Order on the way</small></span>
+    </a>
+
+    <a class="chip-card chip-geomimic" href="#geomimic" data-depth="16">
+      <span class="chip-head"><img src="assets/img/products/geomimic-icon.png" alt="" width="40" height="40"><span><b>GeoMimic</b><small>Live on Google Play</small></span></span>
+      <span class="mock" aria-hidden="true"><span class="mock-map"><i></i></span><small>Mock location on</small></span>
     </a>
   </div>
 </section>
