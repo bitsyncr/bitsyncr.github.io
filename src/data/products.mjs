@@ -99,9 +99,7 @@ export const products = [
       ['Widget & notification', 'Start from the home screen and stop from the notification.'],
       ['Saved places', 'Keep favourites, and import or export them as GPX files.'],
     ],
-    // Not on Google Play yet. When it is live, replace `soon` with
-    // store: 'https://play.google.com/store/apps/details?id=com.bitsyncr.geomimic'
-    soon: 'Coming soon to Google Play',
+    store: 'https://play.google.com/store/apps/details?id=com.bitsyncr.geomimic',
     page: 'geomimic/',
     privacy: 'geomimic/privacy.html',
     visual: {
